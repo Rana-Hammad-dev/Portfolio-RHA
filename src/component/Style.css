@@ -1,0 +1,720 @@
+/* Styling Navbar */
+.navbar {
+    background-color: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1em 2em;
+    transition: all .4s ease-in-out;
+    z-index: 99;
+    position: fixed;
+    top: 0;
+    width: 95%;
+    transition: top 0.3s ease;
+    margin-top: 1em;
+    box-shadow: 3px 3px 12px rgb(213, 210, 210);
+}
+
+.navbar.hhide {
+    top: -100px;
+}
+
+.navbar.show {
+    top: 0;
+}
+
+.navbar h1 {
+    font-family: "Rosemary";
+}
+
+.active {
+    display: block;
+}
+
+.menu {
+    display: none;
+}
+
+.hide {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3em;
+}
+
+.element {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3em;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #555;
+}
+
+.element p {
+    position: relative;
+    cursor: pointer;
+}
+
+.element p::before {
+    content: "";
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    width: 0;
+    height: 2px;
+    background-color: blueviolet;
+    transition: all .4s ease-in-out;
+}
+
+.element p:hover::before {
+    width: 100%;
+}
+
+.navbar button {
+    font-size: 1.2em;
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: .4em 2em;
+    outline: none;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.navbar button:hover {
+    transform: scale(1.1);
+}
+
+@media (max-width:850px) {
+
+    .navbar {
+        position: relative;
+    }
+
+    .element p {
+        margin: .8em 0em;
+    }
+
+    .element {
+        flex-direction: column;
+        padding: 1em;
+        align-items: start;
+        background-color: white;
+        position: absolute;
+        top: 180%;
+        right: 0px;
+        border-radius: 12px;
+        display: none;
+        transition: all .6s;
+    }
+
+    .navbar button {
+        position: absolute;
+        top: 110%;
+        right: 0px;
+        display: none;
+        transition: all .6s;
+    }
+
+    .navbar button.active,
+    .element.active {
+        display: block;
+    }
+
+    .menu {
+        display: block;
+    }
+}
+
+/* Hero Section styling */
+
+.hero-section {
+    width: 100%;
+    max-height: 100vh;
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5em;
+    position: relative;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5em;
+}
+
+.header {
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 3.5em;
+    letter-spacing: -1px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.header h1 span {
+    color: transparent;
+    -webkit-text-stroke: 1.2px blueviolet;
+    position: relative;
+    z-index: 10;
+    font-size: 45px;
+}
+
+.header h1 span::before {
+    content: "";
+    height: 100%;
+    background-color: white;
+    position: absolute;
+    z-index: -1;
+    border-radius: 7px;
+    animation: anime 3s ease-in-out infinite alternate both;
+}
+
+.btn {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+
+.btn button {
+    font-size: 1.3em;
+    border-radius: 50px;
+    border: none;
+    padding: .6em 1.7em;
+    color: white;
+    background-color: blueviolet;
+    transition: all .3s;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn button:hover {
+    transform: scale(1.1);
+}
+
+@keyframes anime {
+    to {
+        width: 20%;
+    }
+
+    from {
+        width: 100%;
+    }
+}
+
+/* About Section Styling */
+
+.about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+    padding: 1em;
+}
+
+.about h1 {
+    font-size: 3em;
+    font-family: "Rosemary";
+}
+
+.paragraph {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    text-align: center;
+    color: #555;
+    padding: 2em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Skills Section Styling */
+
+.skill-section {
+    padding: 1em;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    gap: 2em;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 3em 0em;
+    width: 100%;
+}
+
+.skill-section li {
+    transition: .3s;
+}
+
+.skill-section li:hover {
+    transform: scale(1.07);
+}
+
+.skill {
+    font-family: "Rosemary";
+    font-size: 3em;
+    text-align: center;
+}
+
+.frontend {
+    background-color: white;
+    padding: 1.5em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+    border-radius: 12px;
+    width: 75%;
+}
+
+.frontend ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style-type: none;
+    width: 100%;
+}
+
+.frontend ul li {
+    background-color: #F3F3FF;
+    width: 100%;
+    padding: .4em;
+    border-radius: 7px;
+    border-left: 3.5px solid blueviolet;
+}
+
+.frontend h2 {
+    font-size: 2em;
+    padding: 10px;
+}
+
+.backend {
+    background-color: white;
+    padding: 1.5em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+    border-radius: 12px;
+    width: 75%;
+}
+
+.backend ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style-type: none;
+    width: 100%;
+}
+
+.backend ul li {
+    background-color: #F3F3FF;
+    width: 100%;
+    padding: .4em;
+    border-radius: 7px;
+    border-left: 3.5px solid blueviolet;
+}
+
+.backend h2 {
+    font-size: 2em;
+    padding: 10px;
+}
+
+.tools {
+    background-color: white;
+    padding: 1.5em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+    border-radius: 12px;
+    width: 75%;
+}
+
+.tools ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style-type: none;
+    width: 100%;
+}
+
+.tools ul li {
+    background-color: #F3F3FF;
+    width: 100%;
+    padding: .4em;
+    border-radius: 7px;
+    border-left: 3.5px solid blueviolet;
+}
+
+.tools h2 {
+    font-size: 2em;
+    padding: 10px;
+}
+
+li {
+    cursor: pointer;
+}
+
+.hover {
+    transition: .4s;
+}
+
+.hover:hover {
+    transform: scale(1.1);
+}
+
+/* Project Section Styling */
+
+.project-section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 2em;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 3em 0em;
+}
+
+.project-header {
+    font-size: 2.5em;
+    font-family: "Rosemary";
+    text-align: center;
+}
+
+.projectCard {
+    width: 75%;
+    background-color: white;
+    border-radius: 7px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2em;
+    padding: 1em;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.projectCard:hover {
+    transform: scale(1.1);
+}
+
+.projectCard img {
+    width: 100%;
+    height: 40%;
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+
+.information {
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    text-align: center;
+}
+
+.information h2 {
+    font-size: 1.4em;
+    color: #555;
+}
+
+.information p {
+    color: #555;
+}
+
+/* Contact Section Styling */
+
+.contact-section {
+    width: 100%;
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+form {
+    background-color: white;
+    border-radius: 7px;
+    padding: 2em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2em;
+    width: 100%;
+    transition: .3s;
+}
+
+form:hover {
+    box-shadow: 2px 2px 12px #cdcdcd;
+}
+
+form h1 {
+    font-size: 3em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.form-information {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    width: 100%;
+}
+
+.form-information h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.4em;
+}
+
+.form-information input,
+textarea {
+    border: 1px solid #e9e8e8;
+    border-radius: 4px;
+    font-size: 1em;
+    padding: 5px 10px;
+    outline: none;
+    width: 100%;
+    transition: .3s;
+}
+
+.form-information input:hover {
+    transform: scale(1.05);
+}
+
+.form-information textarea:hover {
+    transform: scale(1.05);
+}
+
+.form-information textarea {
+    font-family: "rosemary";
+}
+
+.form-information textarea {
+    height: 20vh;
+}
+
+.contactbtn {
+    font-size: 1.3em;
+    padding: .4em 2em;
+    border-radius: 7px;
+    border: none;
+    color: white;
+    background-color: blueviolet;
+    cursor: pointer;
+}
+
+.contactbtn:active {
+    transform: scale(1.1);
+}
+
+/* Footer Section Styling */
+
+.footer-section {
+    padding: .4em 1.5em;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100vw;
+    background: linear-gradient(90deg, #e0e0e0, #f5f5f5);
+    padding-top: 1em;
+}
+
+.footer-boxs {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.contact-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-footer h3 {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1em;
+    gap: .5em;
+}
+
+.contact-footer h3 a {
+    font-size: 14px;
+}
+
+.contact-footer h3 a,
+p {
+    color: #555;
+}
+
+.social-handle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2em;
+}
+
+.map {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    padding-bottom: 1em;
+}
+
+.map p {
+    margin: 3px;
+    cursor: pointer;
+    /* font-size: 1.1em; */
+}
+
+.map p:hover {
+    text-decoration: underline;
+    color: #0C67C2;
+}
+
+.map h2 {
+    font-size: 1.3em;
+}
+
+#para {
+    border-top: solid 1px #565555;
+    padding: 3px 0;
+    width: 100%;
+    text-align: center;
+}
+
+.media-handle {
+    transition: .3s;
+    cursor: pointer;
+}
+
+.media-handle:hover {
+    transform: scale(1.1);
+}
+
+@media (min-width:650px) {
+    .hero-section {
+        gap: 1em;
+        height: 90vh;
+    }
+
+    .hero {
+        padding-top: 6em;
+    }
+
+    #special-header {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    .header h1 {
+        font-size: 5em;
+        letter-spacing: -5px;
+    }
+
+    .header h1 span {
+        font-size: 1em;
+    }
+
+    .btn {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .footer-boxs {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        gap: 1em;
+        flex-direction: row;
+        padding: 0px 1em;
+    }
+
+    .contact-section {
+        width: 650px;
+    }
+}
+
+@media (min-width:910px) {
+    .hero-section {
+        /* gap: 1em; */
+        height: 100vh;
+    }
+
+    .hero {
+        padding-top: 9em;
+    }
+
+    .about p {
+        font-size: 1.2em;
+    }
+
+    .header h1 {
+        font-size: 6em;
+    }
+
+    .btn button {
+        width: 12em;
+    }
+
+    .skill-section {
+        flex-direction: row;
+        min-height: auto;
+    }
+
+    .hover {
+        height: 320px;
+    }
+
+    .project-section {
+        flex-direction: row;
+        padding: 1em;
+    }
+}
+
+@media (min-width:1150px) {
+    .hero-section {
+        /* gap: 6em; */
+        height: 100vh;
+    }
+
+    .hero {
+        padding-top: 9em;
+    }
+
+    .header h1 {
+        font-size: 8em;
+    }
+
+    .paragraph {
+        width: 60%;
+    }
+
+    .form-information input,
+    textarea {
+        padding: 1em;
+    }
+
+    .map p {
+        font-size: 1.1em;
+    }
+}
